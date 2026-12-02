@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "聊天模式 chat preset",
+    "description": "Adds the 聊天模式 (Chat Mode) conversation preset: a general chat assistant that talks like the DeepSeek web app, with no file, shell, code, subagent, or workflow tools mounted at all. Its only tools are web_search and web_fetch, used only when you explicitly ask for a search, for current information, or for a page to be read. Each conversation runs on a 50K effective context window: longer history is summarised automatically before it fills up, and the window size is changed in this bundle\u0027s cordis.patch.yml before a restart.",
+    "detail": "docs/DETAIL.md"
+  }
+}
+

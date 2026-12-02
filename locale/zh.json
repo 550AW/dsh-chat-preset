@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "聊天模式 Chat 预设",
+    "description": "新增「聊天模式」会话预设：一个像 DeepSeek 网页版那样对话的通用聊天助手，预置中完全没有挂载文件、终端、代码执行、子代理、工作流等工具，唯一的工具是 web_search 与 web_fetch，且只在你明确要求搜索、查询最新信息或读取某个页面时才使用。会话按 50K 有效上下文窗口运行：接近上限时自动总结压缩，窗口长度在 插件目录\\dsh-chat-preset\\cordis.patch.yml 中修改 contextWindow 后重启 DSH 生效。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

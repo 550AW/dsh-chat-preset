@@ -1,0 +1,46 @@
+{
+  "name": "dsh-chat-preset",
+  "version": "1.4.2",
+  "description": "Adds the 聊天模式 (Chat Mode) agent preset: a conversational assistant whose only tools are web_search and web_fetch, kept inside an adjustable effective context window. Installs from an unpacked folder.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/550AW/dsh-chat-preset.git"
+  },
+  "homepage": "https://github.com/550AW/dsh-chat-preset#readme",
+  "bugs": {
+    "url": "https://github.com/550AW/dsh-chat-preset/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "bundle"
+  ],
+  "type": "module",
+  "imports": {
+    "#libs/schemastery": "./plugin/schemastery.js"
+  },
+  "exports": {
+    ".": "./plugin/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "AGENT-INSTALL.md",
+    "README.md",
+    "cordis.patch.yml",
+    "plugin",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "private": true
+}
